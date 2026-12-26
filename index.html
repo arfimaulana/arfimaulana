@@ -2,31 +2,446 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
-    <title>Arfi Maulana</title>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Arfi Maulana — UI/UX Designer based in Indonesia, transitioning into a Design Engineer." />
+  <title>Arfi Maulana — UI/UX Designer</title>
+
+  <link rel="icon" type="ico" href="./assets/icons/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/reset.css" />
+  <link rel="stylesheet" href="./assets/css/variables.css" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <link rel="stylesheet" href="./assets/css/responsive.css" />
 </head>
 
 <body>
-    <div class="card">
-        <div class="image-container">
-            <img src="profile-web.webp" alt="Avatar Profile" class="avatar-image">
+  <header class="site-header">
+    <div class="container page-frame header-inner">
+      <a href="#top" class="brand" aria-label="Arfi Maulana">
+        <img src="./assets/images/arfi-logo.svg" alt="arfi maulana" class="brand-logo" width="126" height="18" />
+      </a>
+      <a href="mailto:hello@arfimaulana.com" class="btn-nav">
+        <span>Open to work</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right" aria-hidden="true">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path d="M17 7l-10 10" />
+          <path d="M8 7l9 0l0 9" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="page-main">
+    <div class="container page-frame main-inner">
+      <section id="about" class="about-section" aria-labelledby="about-heading">
+        <div class="about-header">
+          <div class="profile">
+            <div class="avatar">
+              <img src="./assets/images/profile.png" alt="Arfi Maulana" width="64" height="64" />
+            </div>
+            <div class="profile-info">
+              <h1 id="about-heading" class="profile-name">Arfi Maulana</h1>
+              <p class="profile-role">UI/UX Designer</p>
+            </div>
+          </div>
+
+          <div class="location-clock" aria-label="Current time in Jakarta">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+              class="icon icon-tabler icons-tabler-outline icon-tabler-clock" aria-hidden="true">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+              <path d="M12 7v5l3 3" />
+            </svg>
+            <span id="jakarta-time">--.-- WIB in Jakarta</span>
+          </div>
         </div>
 
-        <h1 class="heading">Coming soon...</h1>
-
-        <p class="description">
-            Websitenya belum jadi pak. <br>
-            Masih belum tau mau ngisi apaan, nanti kalo udah jadi gue umumin ye, mungkin ada pelangsing buat kita yang
-            endut, hehe.
+        <p class="about-bio">
+          I'm a UI/UX Designer based in Indonesia, currently transitioning into a Design Engineer.
+          I still love designing from scratch. AI speeds up my workflow, but the design decisions
+          stay mine. I'm also open to new opportunities.
         </p>
+
+        <div class="connect-row">
+          <span class="connect-label">Connect with me</span>
+          <nav class="connect-links" aria-label="Social links">
+            <!-- X -->
+            <div class="connect-item">
+              <a href="https://x.com/arfimaulanap" class="mono-link" target="_blank" rel="noopener noreferrer">X</a>
+              <div class="hover-card hover-card-x">
+                <a href="https://x.com/arfimaulanap" class="card-avatar-link" target="_blank" rel="noopener noreferrer"
+                  aria-label="View Arfi Maulana on X">
+                  <img src="./assets/images/profile.png" alt="Arfi Maulana" class="card-avatar" width="44"
+                    height="44" />
+                </a>
+                <div class="card-identity">
+                  <span class="card-name">Arfi Maulana</span>
+                  <span class="card-meta">@arfimaulanap</span>
+                </div>
+                <a href="https://x.com/arfimaulanap" class="card-brand-link" target="_blank" rel="noopener noreferrer"
+                  aria-label="Open X profile">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                    class="card-brand-icon" aria-hidden="true">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path d="M4 4l11.733 16h4.267l-11.733 -16z" />
+                    <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="connect-item">
+              <a href="https://www.linkedin.com/in/arfimaulana/" class="mono-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <div class="hover-card hover-card-linkedin">
+                <div class="linkedin-header">
+                  <a href="https://www.linkedin.com/in/arfimaulana/" target="_blank" class="card-avatar-link"
+                    aria-label="View Arfi Maulana on LinkedIn">
+                    <img src="./assets/images/profile.png" alt="Arfi Maulana" class="card-avatar card-avatar-lg"
+                      width="48" height="48" />
+                  </a>
+                  <a href="https://www.linkedin.com/in/arfimaulana/" target="_blank"
+                    class="card-identity card-identity-link" aria-label="Open LinkedIn profile">
+                    <span class="card-name-row">
+                      <span class="card-name">Arfi Maulana</span>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon card-external-icon" aria-hidden="true">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M17 7l-10 10" />
+                        <path d="M8 7l9 0l0 9" />
+                      </svg>
+                    </span>
+                    <span class="card-meta">Product Designer</span>
+                  </a>
+                </div>
+                <div class="card-divider"></div>
+                <ul class="experience-list">
+                  <li class="experience-item">
+                    <div class="experience-row">
+                      <span class="experience-company">Pixeldesk Studio</span>
+                      <span class="experience-period">2023-2026</span>
+                    </div>
+                    <span class="experience-role">Product Designer</span>
+                  </li>
+                  <li class="experience-item">
+                    <div class="experience-row">
+                      <span class="experience-company">Pickolab Studio</span>
+                      <span class="experience-period">2022-2025</span>
+                    </div>
+                    <span class="experience-role">UI/UX Designer</span>
+                  </li>
+                  <li class="experience-item">
+                    <div class="experience-row">
+                      <span class="experience-company">PT. Regio Teknologi</span>
+                      <span class="experience-period">2021-2022</span>
+                    </div>
+                    <span class="experience-role">Full-stack Web Developer</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="connect-item">
+              <a href="mailto:hello@arfimaulana.com" class="mono-link">Email</a>
+              <div class="hover-card hover-card-email">
+                <span class="email-address">hello@arfimaulana.com</span>
+                <button type="button" class="copy-btn" data-copy="hello@arfimaulana.com"
+                  aria-label="Copy email address">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                    class="icon icon-copy" aria-hidden="true">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <rect x="8" y="8" width="12" height="12" rx="2" />
+                    <path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2" />
+                  </svg>
+                  <span class="copy-label">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Github -->
+            <div class="connect-item">
+              <a href="#" class="mono-link" rel="noopener noreferrer">Github</a>
+              <div class="hover-card hover-card-soon" role="tooltip">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon"
+                  aria-hidden="true">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                  <path d="M12 7v5l3 3" />
+                </svg>
+                <span>Coming Soon</span>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </section>
+
+      <section id="work" class="work-section" aria-labelledby="work-heading">
+        <h2 id="work-heading" class="section-label">Work</h2>
+        <ul class="work-list">
+          <li class="work-item">
+            <a href="#" class="work-link">
+              <div class="work-main">
+                <img src="./assets/icons/companies/Pixeldesk.png" alt="Pixeldesk Studio" class="work-icon" width="26" height="26" />
+                <div class="work-info">
+                  <span class="work-company">Pixeldesk Studio</span>
+                  <span class="work-role">Product Designer</span>
+                </div>
+              </div>
+              <span class="work-period">Jul 2023 - Sep 2026</span>
+            </a>
+          </li>
+
+          <li class="work-item">
+            <a href="#" class="work-link">
+              <div class="work-main">
+                <img src="./assets/icons/companies/Pickolab.png" alt="Pickolab Studio" class="work-icon" width="26" height="26" />
+                <div class="work-info">
+                  <span class="work-company">Pickolab Studio</span>
+                  <span class="work-role">UI/UX Designer</span>
+                </div>
+              </div>
+              <span class="work-period">Jun 2022 - Jun 2025</span>
+            </a>
+          </li>
+
+          <li class="work-item">
+            <a href="#" class="work-link">
+              <div class="work-main">
+                <img src="./assets/icons/companies/High%20Five.png" alt="HighFive" class="work-icon" width="26" height="26" />
+                <div class="work-info">
+                  <span class="work-company">HighFive</span>
+                  <span class="work-role">UI/UX Designer</span>
+                </div>
+              </div>
+              <span class="work-period">Oct 2022 - Jan 2023</span>
+            </a>
+          </li>
+
+          <li class="work-item">
+            <a href="#" class="work-link">
+              <div class="work-main">
+                <img src="./assets/icons/companies/Regio.png" alt="PT. Regio Teknologi Indonesia" class="work-icon" width="26" height="26" />
+                <div class="work-info">
+                  <span class="work-company">PT. Regio Teknologi Indonesia</span>
+                  <span class="work-role">Full-stack Web Dev</span>
+                </div>
+              </div>
+              <span class="work-period">Oct 2021 - May 2022</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="products" class="work-section products-section" aria-labelledby="products-heading">
+        <h2 id="products-heading" class="section-label">Products</h2>
+        <ul class="work-list">
+          <li class="work-item">
+            <a href="#" class="work-link product-link">
+              <div class="work-main">
+                <img src="./assets/icons/companies/UI8.png" alt="UI8" class="work-icon" width="26" height="26" />
+                <div class="work-info">
+                  <span class="work-company">All In One AI Tool Dashboard</span>
+                  <span class="work-role">UI KIT</span>
+                </div>
+              </div>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                class="icon product-arrow" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M17 7l-10 10" />
+                <path d="M8 7l9 0l0 9" />
+              </svg>
+            </a>
+          </li>
+
+          <li class="work-item">
+            <a href="#" class="work-link product-link">
+              <div class="work-main">
+                <img src="./assets/icons/companies/UI8.png" alt="UI8" class="work-icon" width="26" height="26" />
+                <div class="work-info">
+                  <span class="work-company">Project Management Dashboard</span>
+                  <span class="work-role">UI KIT</span>
+                </div>
+              </div>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                class="icon product-arrow" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M17 7l-10 10" />
+                <path d="M8 7l9 0l0 9" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="testimonials" class="work-section testimonials-section" aria-labelledby="testimonials-heading">
+        <div class="testimonials-header">
+          <h2 id="testimonials-heading" class="section-label">Some kind words</h2>
+          <div class="testimonial-controls" aria-label="Testimonial navigation">
+            <button type="button" class="testimonial-nav-btn" id="testimonial-prev" aria-label="Previous testimonial">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                class="icon" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 12l14 0" />
+                <path d="M5 12l6 6" />
+                <path d="M5 12l6 -6" />
+              </svg>
+            </button>
+            <button type="button" class="testimonial-nav-btn" id="testimonial-next" aria-label="Next testimonial">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                class="icon" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 12l14 0" />
+                <path d="M13 18l6 -6" />
+                <path d="M13 6l6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <figure class="testimonial-card" id="testimonial-display" aria-live="polite">
+          <blockquote class="testimonial-quote" id="testimonial-quote">
+            Arfi is highly proficient with design tools, has a great eye for detail, and consistently aims to deliver his best work. He is always eager to learn new tools and techniques and regularly brings fresh, innovative ideas to projects.
+          </blockquote>
+          <figcaption class="testimonial-author">
+            <span class="testimonial-avatar" id="testimonial-avatar">
+              <img src="./assets/images/testimonial-avatar/Hency.png" alt="Hency Soni" width="28" height="28" />
+            </span>
+            <div class="testimonial-author-info">
+              <span class="testimonial-name" id="testimonial-name">Hency Soni</span>
+              <span class="testimonial-role" id="testimonial-role">Founder, Pixeldesk Studio</span>
+            </div>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="explorations" class="work-section explorations-section" aria-labelledby="explorations-heading">
+        <div class="testimonials-header">
+          <h2 id="explorations-heading" class="section-label">Explorations</h2>
+          <div class="testimonial-controls" aria-label="Explorations navigation">
+            <button type="button" class="testimonial-nav-btn" id="exploration-prev" aria-label="Previous exploration">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                class="icon" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 12l14 0" />
+                <path d="M5 12l6 6" />
+                <path d="M5 12l6 -6" />
+              </svg>
+            </button>
+            <button type="button" class="testimonial-nav-btn" id="exploration-next" aria-label="Next exploration">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                class="icon" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 12l14 0" />
+                <path d="M13 18l6 -6" />
+                <path d="M13 6l6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="explorations-viewport">
+          <div class="explorations-track" id="explorations-track">
+            <article class="exploration-card is-active" data-index="0">
+              <div class="exploration-media">
+                <img src="./assets/images/explorations/Aurevia%20%E2%80%94%20Healthcare%20Dashboard%20%282026%29.webp"
+                  alt="Aurevia — Healthcare Dashboard" width="3200" height="2400" decoding="async" />
+              </div>
+              <div class="exploration-footer">
+                <span class="exploration-title">Aurevia — Healthcare Dashboard</span>
+                <span class="exploration-year">2026</span>
+              </div>
+            </article>
+
+            <article class="exploration-card" data-index="1">
+              <div class="exploration-media">
+                <img src="./assets/images/explorations/Essentials%20%E2%80%94%20AI%20Stock%20Dashboard%20%282025%29.webp"
+                  alt="Essentials — AI Stock Dashboard" width="3200" height="2400" decoding="async" />
+              </div>
+              <div class="exploration-footer">
+                <span class="exploration-title">Essentials — AI Stock Dashboard</span>
+                <span class="exploration-year">2025</span>
+              </div>
+            </article>
+
+            <article class="exploration-card" data-index="2">
+              <div class="exploration-media">
+                <img src="./assets/images/explorations/Hostino%20%E2%80%94%20Hosting%20Dashboard%20%282025%29.webp"
+                  alt="Hostino — Hosting Dashboard" width="3200" height="2400" decoding="async" />
+              </div>
+              <div class="exploration-footer">
+                <span class="exploration-title">Hostino — Hosting Dashboard</span>
+                <span class="exploration-year">2025</span>
+              </div>
+            </article>
+
+            <article class="exploration-card" data-index="3">
+              <div class="exploration-media">
+                <img src="./assets/images/explorations/Sevsnape%20%E2%80%94%20Stock%20Dashboard%20%282025%29.webp"
+                  alt="Sevsnape — Stock Dashboard" width="3200" height="2400" decoding="async" />
+              </div>
+              <div class="exploration-footer">
+                <span class="exploration-title">Sevsnape — Stock Dashboard</span>
+                <span class="exploration-year">2025</span>
+              </div>
+            </article>
+
+            <article class="exploration-card" data-index="4">
+              <div class="exploration-media">
+                <img src="./assets/images/explorations/Personal%20Portfolio%20Landing%20Page%20%282024%29.webp"
+                  alt="Personal Portfolio Landing Page" width="3200" height="2400" decoding="async" />
+              </div>
+              <div class="exploration-footer">
+                <span class="exploration-title">Personal Portfolio Landing Page</span>
+                <span class="exploration-year">2024</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p class="footer-copy">&copy; <span id="year">2026</span> Arfi Maulana</p>
+      </footer>
     </div>
+  </main>
+
+  <div class="lightbox" id="exploration-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image preview">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview" data-lightbox-close>
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+          class="icon" aria-hidden="true">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path d="M18 6l-12 12" />
+          <path d="M6 6l12 12" />
+        </svg>
+      </button>
+
+      <img id="lightbox-image" class="lightbox-image" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="./assets/js/main.js" defer></script>
 </body>
 
 </html>
